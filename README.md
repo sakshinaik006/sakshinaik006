@@ -1,11 +1,12 @@
 <div align="center">
 
-# Sakshi Naik
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+Sakshi+Naik;AI-driven+data+systems;Python+%C2%B7+SQL+%C2%B7+Kafka+%C2%B7+FastAPI" alt="Sakshi Naik" />
 
 **IT undergraduate in Bengaluru building AI-driven data systems: the pipeline, the model, and the dashboard on top.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sakshinaik006)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sakshinaik006@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=sakshinaik006&label=Profile+views&color=0e75b6&style=for-the-badge)
 
 <img src="https://skillicons.dev/icons?i=py,postgres,mysql,mongodb,redis,docker,react,fastapi,git,bash,linux,js&theme=dark" />
 
@@ -27,12 +28,12 @@
 
 ### 📊 Most contributed
 
-| Repository | Commits by me | Share of repo |
-| :-- | --: | --: |
-| [Supply chain risk prediction](https://github.com/sakshinaik006/AI-DRIVEN-SUPPLY-CHAIN-MANAGEMENT-RISK-PREDICTION-AND-RESILIENCE-MANAGEMENT-SYSTEM) | 47 | 89% |
-| [ShopSphere](https://github.com/Shop-Sphere-Analytics/Shopsphere) | 29 | 41% |
-| [SmartStock](https://github.com/sakshinaik006/SmartStock) | 19 | 100% |
-| [Software development company lab](https://github.com/sakshinaik006/Software-development-company) | 4 | 100% |
+| Repository | Commits by me |
+| :-- | --: |
+| [Supply chain risk prediction](https://github.com/sakshinaik006/AI-DRIVEN-SUPPLY-CHAIN-MANAGEMENT-RISK-PREDICTION-AND-RESILIENCE-MANAGEMENT-SYSTEM) | 47 |
+| [ShopSphere](https://github.com/Shop-Sphere-Analytics/Shopsphere) | 29 |
+| [SmartStock](https://github.com/sakshinaik006/SmartStock) | 19 |
+| [Software development company lab](https://github.com/sakshinaik006/Software-development-company) | 4 |
 
 ### 🛠️ Stack
 
@@ -56,6 +57,23 @@
 ![Git](https://img.shields.io/badge/git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+
+### 📈 Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sakshinaik006&theme=react-dark&hide_border=true&area=true&height=280" width="100%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sakshinaik006&theme=github_dark" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakshinaik006/sakshinaik006/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/sakshinaik006/sakshinaik006/output/github-contribution-grid-snake.svg" />
+</picture>
+
+### 🎯 Now
+
+- Building a temporal-aware NL2SQL system, where a question is answered against the policy rule that was in force for the dates asked about.
+- Looking for a data engineering, data science, data analyst or machine learning internship in Bengaluru.
+- Sixth semester of an IT degree in data analytics, in Bengaluru.
 
 ### 📫 Reach me
 
