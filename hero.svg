@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Sakshi Naik, AI-driven data systems">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#141E33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EF93C4"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect x="0" y="0" width="6" height="320" fill="url(#accent)"/>
+  <text x="64" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="62" font-weight="700" fill="#FFFFFF" letter-spacing="1">Sakshi Naik</text>
+  <text x="64" y="160" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" fill="#EF93C4" letter-spacing="0.5">AI-driven data systems · Bengaluru, India</text>
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2" fill="#EF93C4">
+    <rect x="64" y="204" width="150" height="52" rx="10" fill="#172033" stroke="#EF93C4" stroke-opacity="0.5"/>
+    <text x="139" y="236" text-anchor="middle">INGEST</text>
+    <rect x="238" y="204" width="150" height="52" rx="10" fill="#172033" stroke="#EF93C4" stroke-opacity="0.5"/>
+    <text x="313" y="236" text-anchor="middle">STORE</text>
+    <rect x="412" y="204" width="150" height="52" rx="10" fill="#172033" stroke="#EF93C4" stroke-opacity="0.5"/>
+    <text x="487" y="236" text-anchor="middle">MODEL</text>
+    <rect x="586" y="204" width="150" height="52" rx="10" fill="#172033" stroke="#EF93C4" stroke-opacity="0.5"/>
+    <text x="661" y="236" text-anchor="middle">SERVE</text>
+  </g>
+  <g stroke="#EF93C4" stroke-opacity="0.5" stroke-width="2">
+    <line x1="214" y1="230" x2="238" y2="230"/>
+    <line x1="388" y1="230" x2="412" y2="230"/>
+    <line x1="562" y1="230" x2="586" y2="230"/>
+  </g>
+  <text x="1136" y="222" text-anchor="end" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#8A97AD" letter-spacing="1">python · sql · kafka · fastapi · react</text>
+  <text x="1136" y="248" text-anchor="end" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#8A97AD" letter-spacing="1">data engineering · analytics · ml</text>
+  <line x1="64" y1="292" x2="1136" y2="292" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+</svg>
