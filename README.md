@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=4000&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Sakshi+Naik" alt="Sakshi Naik" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+Sakshi+Naik" alt="Sakshi Naik" />
 
 **IT undergraduate in Bengaluru building AI-driven data systems: the pipeline, the model, and the dashboard on top.**
 
