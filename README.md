@@ -1,4 +1,4 @@
-[<p align="center">
+<p align="center">
   <img src="./hero.svg" width="100%" alt="Sakshi Naik, AI-driven data systems" />
 </p>
 
