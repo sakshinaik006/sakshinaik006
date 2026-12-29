@@ -90,4 +90,4 @@ I build data systems end to end, and this page is laid out the same way: what go
 <p align="center">
   <a href="mailto:sakshinaik006@gmail.com"><img src="https://img.shields.io/badge/open_to_data_internships-EF93C4?style=for-the-badge&logoColor=0B1220" alt="Open to data internships" /></a>
 </p>
-](https://github.com/imDarshanGK)
+
