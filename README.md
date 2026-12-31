@@ -5,9 +5,7 @@
 <p align="center">
   <a href="mailto:sakshinaik006@gmail.com"><img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=0B1220" alt="Email" /></a>
   <a href="https://github.com/sakshinaik006"><img src="https://img.shields.io/badge/GitHub-EF93C4?style=for-the-badge&logo=github&logoColor=0B1220" alt="GitHub" /></a>
-  <a href="https://smart-stock-teal.vercel.app"><img src="https://img.shields.io/badge/Live_demo-EF93C4?style=for-the-badge&logo=vercel&logoColor=0B1220" alt="Live demo" /></a>
-  <img src="https://komarev.com/ghpvc/?username=sakshinaik006&label=Profile+views&color=EF93C4&style=for-the-badge" alt="Profile views" />
-</p>
+
 
 I build data systems end to end, and this page is laid out the same way: what goes in, where it lands, what gets built on top, and what a person finally sees.
 
